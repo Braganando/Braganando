@@ -57,12 +57,8 @@ Profissional de **Infraestrutura de TI e Redes** com atuação voltada à arquit
 ## 📊 Performance e Engajamento
 
 <p align="center">
-  <a href="https://github.com/Braganando">
-    <img src="./profile/stats.svg" alt="Estatísticas do GitHub"/>
-  </a>
-  <a href="https://github.com/Braganando">
-    <img src="./profile/top-langs.svg" alt="Linguagens Mais Usadas"/>
-  </a>
+  <a href="https://github.com/Braganando"><img height="165" src="./profile/stats.svg" alt="Estatísticas do GitHub"/></a>
+  <a href="https://github.com/Braganando"><img height="165" src="./profile/top-langs.svg" alt="Linguagens Mais Usadas"/></a>
 </p>
 
 ---
