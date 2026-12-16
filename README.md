@@ -58,10 +58,10 @@ Profissional de **Infraestrutura de TI e Redes** com atuação voltada à arquit
 
 <p align="center">
   <a href="https://github.com/Braganando">
-    <img src="https://github-readme-stats.vercel.app/api?username=Braganando&show_icons=true&theme=midnight&hide_border=true&count_private=true" alt="Estatísticas do GitHub"/>
+    <img src="https://github-stats-extended.vercel.app/api?username=Braganando&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub"/>
   </a>
   <a href="https://github.com/Braganando">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Braganando&layout=compact&theme=midnight&hide_border=true" alt="Linguagens Mais Usadas"/>
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Braganando&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens Mais Usadas"/>
   </a>
 </p>
 
