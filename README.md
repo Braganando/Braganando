@@ -46,6 +46,7 @@ Profissional de **Infraestrutura de TI e Redes** com atuação voltada à arquit
 
 | Projeto | Descrição | Status | Stack |
 | :--- | :--- | :--- | :--- |
+| **[cisco-hardening-lab](https://github.com/Braganando/cisco-hardening-lab)** | Laboratório corporativo endurecido no Cisco Packet Tracer (Catalyst 2960 + ISR 2911) com 6 VLANs (*Router-on-a-Stick*), Extended ACLs *stateless*, *Port Security* (`SecureSticky`), *DHCP Snooping*, SSHv2 e validação Red/Blue Team com scanner TCP em Python embarcado (`SBC-PT`). | **Release `v1.0.0`** | `Cisco IOS`, `Packet Tracer`, `VLAN/ACL`, `Python` |
 | **[smb-secure-network-30-users](https://github.com/Braganando/smb-secure-network-30-users)** | Laboratório corporativo multi-VLAN (`MGMT`, `CORP`, `SRV`, `CFTV`, `GUEST`) em VirtualBox com firewall OPNsense, switch MikroTik CHR, *hardening* de serviços e validação Red/Blue Team (`nmap`, `tcpdump`). | **Release `v1.0.0`** | `OPNsense`, `MikroTik`, `VLAN`, `Kali Linux` |
 | **[Py_Scanner](https://github.com/Braganando/py-scanner)** | Scanner de portas TCP e *Banner Grabbing* em Python puro (`socket`) com benchmark estatístico de 30 execuções comparado ao Nmap (`-sT` / `-sS`) contra Metasploitable 2 (TCC CPET). | **Concluído** | `Python`, `TCP/IP`, `Nmap`, `Linux` |
 | **[sistema-estatistico-flask](https://github.com/Braganando/sistema-estatistico-flask)** | Aplicação web com autenticação (`PBKDF2-SHA256`), controle de acesso por perfis (**RBAC**), painel de análise estatística/financeira, geração de relatórios em PDF e proteção de credenciais/uploads (LGPD). | **Concluído** | `Python`, `Flask`, `SQLite`, `RBAC` |
@@ -71,7 +72,7 @@ Profissional de **Infraestrutura de TI e Redes** com atuação voltada à arquit
 * **Residência Tecnológica:** Infraestrutura de Aplicações & IA — TrendsIA (Instituto Hardware BR / UNIVESP).
 * **Hardware & Bancada:** Manutenção de Microcomputadores (SENAC) e diagnóstico eletrônico de componentes em bancada.
 * **Certificações em Redes & Segurança:** Fundamentos em Redes e Cibersegurança (IBSEC), Hardening em Switch (ESR/RNP), Especialização Red Team (Hackers do Bem / RNP) e Google Cybersecurity (*Foundations* & *Manage Security Risks*).
-* **Em preparação:** CompTIA Security+.
+* **Em preparação:** CompTIA Network+ e CompTIA Security+.
 * **Base Acadêmica Complementar:** Mestrado em Ciências e Graduação pela FMRP-USP (sólida base analítica, documentação técnica e pesquisa quantitativa).
 * **Idiomas:** Inglês Avançado (C1).
 
